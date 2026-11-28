@@ -7,6 +7,9 @@ last-window-fullscreen=false
 last-window-maximised=false
 last-window-size=(1086, 782)
 
+[org/gnome/GWeather4]
+temperature-unit='centigrade'
+
 [org/gnome/Ptyxis]
 default-profile-uuid='7aa819e9158bb4851b1e55126af89e72'
 profile-uuids=['7aa819e9158bb4851b1e55126af89e72']
@@ -28,7 +31,7 @@ view='icon-view'
 window-maximized=true
 
 [org/gnome/control-center]
-last-panel='wifi'
+last-panel='system'
 window-state=(980, 640, false)
 
 [org/gnome/desktop/a11y]
@@ -63,8 +66,8 @@ translate=true
 [org/gnome/desktop/background]
 color-shading-type='solid'
 picture-options='zoom'
-picture-uri='file:///home/matheus/.local/share/backgrounds/2026-11-14-14-53-33-wallhaven-8g8q32.jpg'
-picture-uri-dark='file:///home/matheus/.local/share/backgrounds/2026-11-14-14-53-33-wallhaven-8g8q32.jpg'
+picture-uri='file:///home/matheus/.config/background'
+picture-uri-dark='file:///home/matheus/.config/background'
 primary-color='#000000000000'
 secondary-color='#000000000000'
 
@@ -75,7 +78,8 @@ xkb-options=@as []
 
 [org/gnome/desktop/interface]
 accent-color='slate'
-color-scheme='prefer-dark'
+clock-format='24h'
+color-scheme='default'
 cursor-blink=true
 cursor-blink-time=1200
 cursor-size=0
@@ -86,13 +90,16 @@ enable-hot-corners=false
 font-name='Noto Sans 10'
 gtk-key-theme=''
 gtk-theme='MacTahoe-Dark'
-icon-theme='WhiteSur-dark'
+icon-theme='Adwaita'
 monospace-font-name='Adwaita Mono 11'
 scaling-factor=uint32 1
 show-battery-percentage=true
 text-scaling-factor=1.1000000000000001
 toolbar-style='text'
 toolkit-accessibility=false
+
+[org/gnome/desktop/lockdown]
+disable-log-out=false
 
 [org/gnome/desktop/notifications]
 application-children=['org-gnome-software', 'org-mozilla-firefox', 'org-qbittorrent-qbittorrent', 'steam', 'discord', 'vlc', 'gnome-power-panel', 'gnome-about-panel', 'org-gnome-extensions', 'com-mattjakeman-extensionmanager', 'firefox', 'com-microsoft-vscode', 'com-spotify-client', 'ai-opencode-opencode', 'microsoft-edge', 'org-gnome-nautilus', 'google-chrome']
@@ -149,7 +156,7 @@ application-id='steam.desktop'
 application-id='vlc.desktop'
 
 [org/gnome/desktop/peripherals/keyboard]
-numlock-state=true
+numlock-state=false
 
 [org/gnome/desktop/peripherals/mouse]
 accel-profile='flat'
@@ -192,6 +199,10 @@ unmaximize=['<Super>Down', '<Alt>F5']
 [org/gnome/desktop/wm/preferences]
 action-middle-click-titlebar='lower'
 button-layout='icon,menu:minimize,maximize,close'
+
+[org/gnome/epiphany/state]
+is-maximized=false
+window-size=(1024, 768)
 
 [org/gnome/file-roller/listing]
 list-mode='as-folder'
@@ -285,7 +296,7 @@ last-folder-path='/run/media/mat/Ventoy/important/Faculdade/CircuLivro'
 
 [org/gnome/settings-daemon/plugins/color]
 night-light-enabled=false
-night-light-last-coordinates=(-23.5228, -46.188299999999998)
+night-light-last-coordinates=(-23.414999999999999, -46.034999999999997)
 night-light-schedule-automatic=false
 
 [org/gnome/settings-daemon/plugins/housekeeping]
@@ -295,9 +306,10 @@ donation-reminder-last-shown=int64 1795366655299787
 sleep-inactive-ac-type='suspend'
 
 [org/gnome/shell]
+always-show-log-out=true
 app-picker-layout=[{'org.gnome.Contacts.desktop': <{'position': <0>}>, 'org.gnome.Weather.desktop': <{'position': <1>}>, 'org.gnome.clocks.desktop': <{'position': <2>}>, 'org.gnome.Maps.desktop': <{'position': <3>}>, 'org.gnome.Settings.desktop': <{'position': <4>}>, 'org.gnome.Characters.desktop': <{'position': <5>}>, 'Utilities': <{'position': <6>}>, 'System': <{'position': <7>}>, 'mpv.desktop': <{'position': <8>}>, 'org.gnome.Music.desktop': <{'position': <9>}>, 'org.gnome.SimpleScan.desktop': <{'position': <10>}>, 'org.gnome.Snapshot.desktop': <{'position': <11>}>, 'org.gnome.Console.desktop': <{'position': <12>}>, 'org.gnome.Tour.desktop': <{'position': <13>}>, 'org.gnome.Yelp.desktop': <{'position': <14>}>, 'htop.desktop': <{'position': <15>}>, 'ai.opencode.desktop.desktop': <{'position': <16>}>}, {'org.gnome.Software.desktop': <{'position': <0>}>, 'org.gnome.TextEditor.desktop': <{'position': <1>}>, 'org.gnome.Calculator.desktop': <{'position': <2>}>, 'com.mattjakeman.ExtensionManager.desktop': <{'position': <3>}>, 'lstopo.desktop': <{'position': <4>}>, 'qv4l2.desktop': <{'position': <5>}>, 'qvidcap.desktop': <{'position': <6>}>, 'nm-connection-editor.desktop': <{'position': <7>}>, 'org.gnome.Calendar.desktop': <{'position': <8>}>, 'org.gnome.tweaks.desktop': <{'position': <9>}>, 'org.gnome.Epiphany.desktop': <{'position': <10>}>, 'org.qbittorrent.qBittorrent.desktop': <{'position': <11>}>, 'vlc.desktop': <{'position': <12>}>, 'com.stremio.Stremio.desktop': <{'position': <13>}>}, {'vim.desktop': <{'position': <0>}>, 'nvim.desktop': <{'position': <1>}>, 'firefox.desktop': <{'position': <2>}>}]
-disabled-extensions=['tilingshell@ferrarodomenico.com', 'places-menu@gnome-shell-extensions.gcampax.github.com', 'window-list@gnome-shell-extensions.gcampax.github.com', 'dash-to-dock@micxgx.gmail.com', 'desktop-widgets@r3nhick', 'runcat@kolesnikov.se', 'kiwimenu@kemma', 'user-theme@gnome-shell-extensions.gcampax.github.com']
-enabled-extensions=['bluetooth-battery-monitor@v8v88v8v88.com', 'background-logo@fedorahosted.org', 'clipboard-indicator@tudmotu.com', 'saturation-extension@zb3.me', 'Bluetooth-Battery-Meter@maniacx.github.com', 'glidedock@bquangthien25.github.io', 'caffeine@patapon.info', 'BetterTrayIcons@nexaknight.com', 'just-perfection-desktop@just-perfection', 'blur-my-shell@aunetx', 'kiwi@kemma', 'Vitals@CoreCoding.com', 'advanced-alt-tab@G-dH.github.com', 'nowplaying@epogonii.github.io', 'weatheroclock@CleoMenezesJr.github.io']
+disabled-extensions=['tilingshell@ferrarodomenico.com', 'places-menu@gnome-shell-extensions.gcampax.github.com', 'window-list@gnome-shell-extensions.gcampax.github.com', 'dash-to-dock@micxgx.gmail.com', 'desktop-widgets@r3nhick', 'runcat@kolesnikov.se', 'kiwimenu@kemma', 'user-theme@gnome-shell-extensions.gcampax.github.com', 'clipboard-indicator@tudmotu.com']
+enabled-extensions=['bluetooth-battery-monitor@v8v88v8v88.com', 'background-logo@fedorahosted.org', 'saturation-extension@zb3.me', 'Bluetooth-Battery-Meter@maniacx.github.com', 'glidedock@bquangthien25.github.io', 'caffeine@patapon.info', 'BetterTrayIcons@nexaknight.com', 'blur-my-shell@aunetx', 'kiwi@kemma', 'Vitals@CoreCoding.com', 'advanced-alt-tab@G-dH.github.com', 'nowplaying@epogonii.github.io', 'weatheroclock@CleoMenezesJr.github.io', 'just-perfection-desktop@just-perfection']
 favorite-apps=['microsoft-edge.desktop', 'org.gnome.Nautilus.desktop', 'discord.desktop', 'com.mitchellh.ghostty.desktop', 'com.microsoft.VSCode.desktop', 'steam.desktop', 'com.spotify.Client.desktop', 'ai.opencode.opencode.desktop']
 last-selected-power-profile='performance'
 welcome-dialog-last-shown-version='51.0'
@@ -358,7 +370,7 @@ screenshot-corner-radius=36
 
 [org/gnome/shell/extensions/caffeine]
 cli-toggle=false
-indicator-position-max=2
+indicator-position-max=1
 user-enabled=false
 
 [org/gnome/shell/extensions/clipboard-indicator]
