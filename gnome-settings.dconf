@@ -66,8 +66,8 @@ translate=true
 [org/gnome/desktop/background]
 color-shading-type='solid'
 picture-options='zoom'
-picture-uri='file:///home/matheus/.config/background'
-picture-uri-dark='file:///home/matheus/.config/background'
+picture-uri='file://@HOME@/.config/background'
+picture-uri-dark='file://@HOME@/.config/background'
 primary-color='#000000000000'
 secondary-color='#000000000000'
 
@@ -177,7 +177,7 @@ report-technical-problems=false
 [org/gnome/desktop/screensaver]
 color-shading-type='solid'
 picture-options='zoom'
-picture-uri='file:///home/matheus/.local/share/backgrounds/2026-11-23-02-59-03-wallhaven-mloxz8.jpg'
+picture-uri='file://@HOME@/.local/share/backgrounds/2026-11-23-02-59-03-wallhaven-mloxz8.jpg'
 primary-color='#000000000000'
 secondary-color='#000000000000'
 
@@ -283,13 +283,13 @@ text-color='blue'
 window-height=1162
 
 [org/gnome/portal/filechooser/ai.opencode.opencode]
-last-folder-path='/home/matheus/Downloads/PortfolioMat-main'
+last-folder-path='@HOME@/Downloads/PortfolioMat-main'
 
 [org/gnome/portal/filechooser/firefox]
-last-folder-path='/home/matheus/Downloads'
+last-folder-path='@HOME@/Downloads'
 
 [org/gnome/portal/filechooser/org.gnome.Settings]
-last-folder-path='/home/matheus/Downloads'
+last-folder-path='@HOME@/Downloads'
 
 [org/gnome/portal/filechooser/org.mozilla.firefox]
 last-folder-path='/run/media/mat/Ventoy/important/Faculdade/CircuLivro'
@@ -342,7 +342,7 @@ win-switcher-single-prev-size=192
 
 [org/gnome/shell/extensions/bettertrayicons]
 app-config-sync-meta='{"entries":{"blueman-tray":{"m":1795155127255,"h":"5465b825"},"vlc":{"m":1795155213125,"h":"5465b825"},"qbittorrent":{"m":1795156689591,"h":"5465b825"},"flatpak-com.spotify.client":{"m":1795317634531,"h":"5465b825"},"arch-update-tray":{"m":1795318264263,"h":"5465b825"},"discord":{"m":1795453185968,"h":"5465b825"}},"tombstones":{}}'
-app-configs='{"blueman-tray":{"title":"blueman","detected_icon":"blueman-disabled","seen_icons":["blueman-disabled"]},"vlc":{"title":"vlc","detected_icon":"vlc","seen_icons":["vlc"]},"qbittorrent":{"title":"qBittorrent","cached_icon_path":"/home/matheus/.cache/bettertrayicons/icons/qbittorrent.png"},"flatpak-com.spotify.client":{"title":"spotify","detected_icon":"com.spotify.Client-symbolic","packaging":"flatpak","seen_icons":["com.spotify.Client-symbolic"]},"arch-update-tray":{"title":"Cachy-Update","detected_icon":"cachy-update-blue","seen_icons":["cachy-update-blue","cachy-update_updates-available-blue"]},"discord":{"title":"discord","icon_theme_path":"/tmp/org.chromium.Chromium.HP5FdN","cached_icon_path":"/home/matheus/.cache/bettertrayicons/icons/discord.png"}}'
+app-configs='{"blueman-tray":{"title":"blueman","detected_icon":"blueman-disabled","seen_icons":["blueman-disabled"]},"vlc":{"title":"vlc","detected_icon":"vlc","seen_icons":["vlc"]},"qbittorrent":{"title":"qBittorrent","cached_icon_path":"@HOME@/.cache/bettertrayicons/icons/qbittorrent.png"},"flatpak-com.spotify.client":{"title":"spotify","detected_icon":"com.spotify.Client-symbolic","packaging":"flatpak","seen_icons":["com.spotify.Client-symbolic"]},"arch-update-tray":{"title":"Cachy-Update","detected_icon":"cachy-update-blue","seen_icons":["cachy-update-blue","cachy-update_updates-available-blue"]},"discord":{"title":"discord","icon_theme_path":"/tmp/org.chromium.Chromium.HP5FdN","cached_icon_path":"@HOME@/.cache/bettertrayicons/icons/discord.png"}}'
 
 [org/gnome/shell/extensions/bluetooth-battery-monitor]
 always-show-percentage=false

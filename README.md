@@ -7,7 +7,7 @@
 ![Desktop](screenshots/desktop.png)
 
 Meu setup de GNOME com visual estilo macOS, guardado pra restaurar em qualquer distro
-(Fedora, CachyOS/Arch).
+(Fedora, CachyOS, Arch).
 
 ---
 
@@ -15,7 +15,7 @@ Meu setup de GNOME com visual estilo macOS, guardado pra restaurar em qualquer d
 
 - 🎨 **Tema:** MacTahoe-Dark (GTK), ícones WhiteSur, cursor Future-cyan
 - 🧩 **Extensões:** Blur my Shell, Glidedock, Tiling Shell, Vitals, Caffeine, Weather O'Clock, Desktop Widgets e mais
-- 🐟 **Terminal:** Ptyxis + Fish + Fastfetch
+- 🐟 **Terminal:** Ghostty + Fish + Fastfetch
 - 🎬 **Apps:** configs do MPV e GTK
 - 🖼️ **Wallpapers** que eu uso
 
@@ -27,7 +27,7 @@ cd meus-dotfiles
 ./install.sh
 ```
 
-O script faz **backup** do que já existe em `~/.config-backups/` antes de sobrescrever.
+O `install.sh` copia os configs para `~/.config` e carrega o dconf, trocando `@HOME@` pelo seu `$HOME`.
 
 > ⚠️ Antes de rodar, instala o tema, os ícones e o cursor (eles não estão no repo, pesam muito):
 > [MacTahoe GTK](https://github.com/vinceliuice/MacTahoe-gtk-theme) ·
@@ -38,26 +38,28 @@ O script faz **backup** do que já existe em `~/.config-backups/` antes de sobre
 
 | Pasta / arquivo | O que é |
 |---|---|
-| `install.sh` | instala tudo (wallpapers, configs, extensões, flatpaks, dconf) |
+| `install.sh` | restaura configs e dconf (usa `@HOME@` -> `$HOME`) |
 | `gnome-settings.dconf` | configurações do GNOME (tema, dock, atalhos, extensões) |
-| `extensoes/` | extensões do GNOME Shell |
-| `config/` | configs de apps (fastfetch, mpv, gtk, Ptyxis) |
+| `arquivos/extensoes/` | extensões do GNOME Shell |
+| `config/` | configs de apps (fastfetch, mpv, gtk, Ghostty) |
 | `fish/` | config do Fish |
 | `wallpapers/` | papéis de parede |
 | `flatpaks.txt` | lista de Flatpaks |
 | `pacotes-fedora.txt` | pacotes instalados no Fedora (referência) |
+| `pacotes-arch.txt` | pacotes instalados no Arch (referência) |
+| `sistema/` | arquivos de `/etc` (sysctl, udev, zram, PAM do sudo) |
 
 ## 🔄 Atualizar o backup
 
 ```bash
-dconf dump / > gnome-settings.dconf
+dconf dump / | sed "s#$HOME#@HOME@#g" > gnome-settings.dconf
 gnome-extensions list --enabled > extensoes-ativas.txt
 flatpak list --app --columns=application > flatpaks.txt
+pacman -Qqe > pacotes-arch.txt
 git add . && git commit -m "atualiza dotfiles" && git push
 ```
 
 ## 📝 Notas
 
-- O `dconf` aponta pro wallpaper em `/home/mat/.local/share/backgrounds/`. Se o usuário for outro, ajusta com `gsettings set org.gnome.desktop.background picture-uri ...`
+- Os caminhos do usuário aparecem como `@HOME@` no dconf e nos configs. Use sempre o `install.sh`, não `dconf load` direto.
 - Nunca subir: `discord/`, `gh/`, `goa-1.0/`, `mozilla/` (tokens e dados pessoais).
-EOF

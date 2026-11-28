@@ -3,4 +3,4 @@ if status is-interactive
 end
 
 # Created by `pipx` on 2026-11-16 02:40:55
-set PATH $PATH /home/mat/.local/bin
+set PATH $PATH @HOME@/.local/bin
