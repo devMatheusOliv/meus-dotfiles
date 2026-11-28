@@ -1,0 +1,2 @@
+SUBSYSTEM=="power_supply", ATTR{type}=="Mains", ATTR{online}=="0", RUN+="/bin/sh -c 'echo 100 > /sys/devices/system/cpu/intel_pstate/max_perf_pct'"
+SUBSYSTEM=="power_supply", ATTR{type}=="Mains", ATTR{online}=="1", RUN+="/bin/sh -c 'echo 80 > /sys/devices/system/cpu/intel_pstate/max_perf_pct'"

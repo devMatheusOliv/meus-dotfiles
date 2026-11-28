@@ -2,3 +2,4 @@ ai.opencode.opencode
 com.mattjakeman.ExtensionManager
 com.spotify.Client
 com.stremio.Stremio
+md.obsidian.Obsidian

@@ -1,11 +1,9 @@
 advanced-alt-tab@G-dH.github.com
 blur-my-shell@aunetx
 caffeine@patapon.info
-clipboard-indicator@tudmotu.com
 glidedock@bquangthien25.github.io
 just-perfection-desktop@just-perfection
 kiwi@kemma
 saturation-extension@zb3.me
 Vitals@CoreCoding.com
-BetterTrayIcons@nexaknight.com
-nowplaying@epogonii.github.io
+weatheroclock@CleoMenezesJr.github.io
