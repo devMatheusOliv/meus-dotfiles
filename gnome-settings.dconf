@@ -63,8 +63,8 @@ translate=true
 [org/gnome/desktop/background]
 color-shading-type='solid'
 picture-options='zoom'
-picture-uri='file:///home/matheus/.local/share/backgrounds/2026-11-23-02-59-03-wallhaven-mloxz8.jpg'
-picture-uri-dark='file:///home/matheus/.local/share/backgrounds/2026-11-23-02-59-03-wallhaven-mloxz8.jpg'
+picture-uri='file:///home/matheus/.local/share/backgrounds/2026-11-14-14-53-33-wallhaven-8g8q32.jpg'
+picture-uri-dark='file:///home/matheus/.local/share/backgrounds/2026-11-14-14-53-33-wallhaven-8g8q32.jpg'
 primary-color='#000000000000'
 secondary-color='#000000000000'
 
@@ -85,12 +85,12 @@ enable-animations=true
 enable-hot-corners=false
 font-name='Noto Sans 10'
 gtk-key-theme=''
-gtk-theme='MacTahoe-Light-solid'
-icon-theme='Adwaita'
+gtk-theme='MacTahoe-Dark'
+icon-theme='WhiteSur-dark'
 monospace-font-name='Adwaita Mono 11'
 scaling-factor=uint32 1
 show-battery-percentage=true
-text-scaling-factor=1.3
+text-scaling-factor=1.1000000000000001
 toolbar-style='text'
 toolkit-accessibility=false
 
@@ -295,9 +295,9 @@ donation-reminder-last-shown=int64 1795366655299787
 sleep-inactive-ac-type='suspend'
 
 [org/gnome/shell]
-app-picker-layout=[{'btop.desktop': <{'position': <0>}>, 'btrfs-assistant.desktop': <{'position': <1>}>, 'org.cachyos.KernelManager.desktop': <{'position': <2>}>, 'cachyos-pi.desktop': <{'position': <3>}>, 'org.gnome.Settings.desktop': <{'position': <4>}>, 'org.gnome.Characters.desktop': <{'position': <5>}>, 'Utilities': <{'position': <6>}>, 'System': <{'position': <7>}>, 'mpv.desktop': <{'position': <8>}>}, {'org.gnome.Software.desktop': <{'position': <0>}>, 'org.gnome.TextEditor.desktop': <{'position': <1>}>, 'org.gnome.Calculator.desktop': <{'position': <2>}>, 'com.mattjakeman.ExtensionManager.desktop': <{'position': <3>}>, 'lstopo.desktop': <{'position': <4>}>, 'limine-snapper-restore.desktop': <{'position': <5>}>, 'org.gnome.Meld.desktop': <{'position': <6>}>, 'micro.desktop': <{'position': <7>}>, 'qv4l2.desktop': <{'position': <8>}>, 'qvidcap.desktop': <{'position': <9>}>, 'nm-connection-editor.desktop': <{'position': <10>}>, 'org.gnome.FileRoller.desktop': <{'position': <11>}>, 'org.gnome.tweaks.desktop': <{'position': <12>}>, 'cachyos-hello.desktop': <{'position': <13>}>, 'com.shellyorg.shelly.desktop': <{'position': <14>}>, 'org.gnome.GTK4ThemeSwitcher.desktop': <{'position': <15>}>, 'org.gnome.Ptyxis.desktop': <{'position': <16>}>, 'org.qbittorrent.qBittorrent.desktop': <{'position': <17>}>, 'vlc.desktop': <{'position': <18>}>, 'com.stremio.Stremio.desktop': <{'position': <19>}>, 'io.github.Faugus.faugus-launcher.desktop': <{'position': <20>}>, 'io.github.benjamimgois.goverlay.desktop': <{'position': <21>}>, 'com.heroicgameslauncher.hgl.desktop': <{'position': <22>}>, 'net.lutris.Lutris.desktop': <{'position': <23>}>}, {'org.cachyos.scx-manager.desktop': <{'position': <0>}>, 'org.x.editor.desktop': <{'position': <1>}>, 'vim.desktop': <{'position': <2>}>, 'org.pulseaudio.pavucontrol.desktop': <{'position': <3>}>, 'protontricks.desktop': <{'position': <4>}>, 'winetricks.desktop': <{'position': <5>}>, 'netbeans.desktop': <{'position': <6>}>, 'cmake-gui.desktop': <{'position': <7>}>, 'io.dbeaver.DBeaver.desktop': <{'position': <8>}>, 'nvim.desktop': <{'position': <9>}>, 'jconsole-java-openjdk.desktop': <{'position': <10>}>, 'jshell-java-openjdk.desktop': <{'position': <11>}>, 'ipython.desktop': <{'position': <12>}>, 'jupyterlab.desktop': <{'position': <13>}>, 'com.obsproject.Studio.desktop': <{'position': <14>}>, 'org.telegram.desktop.desktop': <{'position': <15>}>, 'auto-cpufreq-gtk.desktop': <{'position': <16>}>, 'firefox.desktop': <{'position': <17>}>}]
-disabled-extensions=['tilingshell@ferrarodomenico.com', 'places-menu@gnome-shell-extensions.gcampax.github.com', 'window-list@gnome-shell-extensions.gcampax.github.com', 'dash-to-dock@micxgx.gmail.com', 'desktop-widgets@r3nhick', 'runcat@kolesnikov.se', 'kiwimenu@kemma', 'weatheroclock@CleoMenezesJr.github.io', 'user-theme@gnome-shell-extensions.gcampax.github.com']
-enabled-extensions=['bluetooth-battery-monitor@v8v88v8v88.com', 'background-logo@fedorahosted.org', 'clipboard-indicator@tudmotu.com', 'saturation-extension@zb3.me', 'Bluetooth-Battery-Meter@maniacx.github.com', 'glidedock@bquangthien25.github.io', 'caffeine@patapon.info', 'BetterTrayIcons@nexaknight.com', 'just-perfection-desktop@just-perfection', 'blur-my-shell@aunetx', 'kiwi@kemma', 'Vitals@CoreCoding.com', 'advanced-alt-tab@G-dH.github.com', 'nowplaying@epogonii.github.io']
+app-picker-layout=[{'org.gnome.Contacts.desktop': <{'position': <0>}>, 'org.gnome.Weather.desktop': <{'position': <1>}>, 'org.gnome.clocks.desktop': <{'position': <2>}>, 'org.gnome.Maps.desktop': <{'position': <3>}>, 'org.gnome.Settings.desktop': <{'position': <4>}>, 'org.gnome.Characters.desktop': <{'position': <5>}>, 'Utilities': <{'position': <6>}>, 'System': <{'position': <7>}>, 'mpv.desktop': <{'position': <8>}>, 'org.gnome.Music.desktop': <{'position': <9>}>, 'org.gnome.SimpleScan.desktop': <{'position': <10>}>, 'org.gnome.Snapshot.desktop': <{'position': <11>}>, 'org.gnome.Console.desktop': <{'position': <12>}>, 'org.gnome.Tour.desktop': <{'position': <13>}>, 'org.gnome.Yelp.desktop': <{'position': <14>}>, 'htop.desktop': <{'position': <15>}>, 'ai.opencode.desktop.desktop': <{'position': <16>}>}, {'org.gnome.Software.desktop': <{'position': <0>}>, 'org.gnome.TextEditor.desktop': <{'position': <1>}>, 'org.gnome.Calculator.desktop': <{'position': <2>}>, 'com.mattjakeman.ExtensionManager.desktop': <{'position': <3>}>, 'lstopo.desktop': <{'position': <4>}>, 'qv4l2.desktop': <{'position': <5>}>, 'qvidcap.desktop': <{'position': <6>}>, 'nm-connection-editor.desktop': <{'position': <7>}>, 'org.gnome.Calendar.desktop': <{'position': <8>}>, 'org.gnome.tweaks.desktop': <{'position': <9>}>, 'org.gnome.Epiphany.desktop': <{'position': <10>}>, 'org.qbittorrent.qBittorrent.desktop': <{'position': <11>}>, 'vlc.desktop': <{'position': <12>}>, 'com.stremio.Stremio.desktop': <{'position': <13>}>}, {'vim.desktop': <{'position': <0>}>, 'nvim.desktop': <{'position': <1>}>, 'firefox.desktop': <{'position': <2>}>}]
+disabled-extensions=['tilingshell@ferrarodomenico.com', 'places-menu@gnome-shell-extensions.gcampax.github.com', 'window-list@gnome-shell-extensions.gcampax.github.com', 'dash-to-dock@micxgx.gmail.com', 'desktop-widgets@r3nhick', 'runcat@kolesnikov.se', 'kiwimenu@kemma', 'user-theme@gnome-shell-extensions.gcampax.github.com']
+enabled-extensions=['bluetooth-battery-monitor@v8v88v8v88.com', 'background-logo@fedorahosted.org', 'clipboard-indicator@tudmotu.com', 'saturation-extension@zb3.me', 'Bluetooth-Battery-Meter@maniacx.github.com', 'glidedock@bquangthien25.github.io', 'caffeine@patapon.info', 'BetterTrayIcons@nexaknight.com', 'just-perfection-desktop@just-perfection', 'blur-my-shell@aunetx', 'kiwi@kemma', 'Vitals@CoreCoding.com', 'advanced-alt-tab@G-dH.github.com', 'nowplaying@epogonii.github.io', 'weatheroclock@CleoMenezesJr.github.io']
 favorite-apps=['microsoft-edge.desktop', 'org.gnome.Nautilus.desktop', 'discord.desktop', 'com.mitchellh.ghostty.desktop', 'com.microsoft.VSCode.desktop', 'steam.desktop', 'com.spotify.Client.desktop', 'ai.opencode.opencode.desktop']
 last-selected-power-profile='performance'
 welcome-dialog-last-shown-version='51.0'
@@ -358,7 +358,7 @@ screenshot-corner-radius=36
 
 [org/gnome/shell/extensions/caffeine]
 cli-toggle=false
-indicator-position-max=1
+indicator-position-max=2
 user-enabled=false
 
 [org/gnome/shell/extensions/clipboard-indicator]
@@ -477,7 +477,7 @@ name='MacTahoe-Dark'
 hot-sensors=['_memory_allocated_', '__temperature_avg__']
 
 [org/gnome/shell/extensions/weather-oclock]
-weather-after-clock=false
+weather-after-clock=true
 
 [org/gnome/shell/weather]
 automatic-location=true
@@ -487,7 +487,7 @@ locations=[<(uint32 2, <('Mogi das Cruzes', 'SBGR', false, [(-0.4089888155662403
 locations=@av []
 
 [org/gnome/software]
-check-timestamp=int64 1795450170
+check-timestamp=int64 1795895830
 first-run=false
 flatpak-purge-timestamp=int64 1795398490
 install-timestamp=int64 1794762687
