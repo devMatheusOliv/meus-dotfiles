@@ -4,12 +4,16 @@
 ![GNOME](https://img.shields.io/badge/GNOME-51-4A86CF?style=flat&logo=gnome&logoColor=white)
 ![Fish](https://img.shields.io/badge/shell-fish-4aae46?style=flat)
 
-![Desktop](screenshots/desktop.png)
+[Capturas do desktop](screenshots/)
 
 Meu setup de GNOME com visual estilo macOS, guardado pra restaurar em qualquer distro
 (Fedora, CachyOS, Arch).
 
 ---
+
+## Como avaliar
+
+Compare a configuração do seu ambiente com os arquivos deste repositório antes de copiar qualquer ajuste. Teste uma mudança por vez em um perfil separado.
 
 ## ✨ O que tem aqui
 
